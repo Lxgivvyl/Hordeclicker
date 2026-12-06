@@ -1,5 +1,7 @@
 # Hordeclicker
 
+![Hordeclicker: екран тимчасового блокування створення персонажа за Орду у WoW Forever](../assets/hordeclicker-cover.jpg)
+
 Безкоштовний портативний автоклікер для Windows x64, який автоматизує спроби створити персонажа за Орду у WoW Forever (World of Warcraft).
 
 [Релізи](https://github.com/Lxgivvyl/Hordeclicker/releases) · [Відеодемонстрація](https://youtu.be/86Qr7rZCTDw) · [Повідомити про помилку](https://github.com/Lxgivvyl/Hordeclicker/issues/new?template=bug-report.md) · [English](../README.md)

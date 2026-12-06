@@ -1,5 +1,7 @@
 # Hordeclicker
 
+![Hordeclicker: the Horde character creation lock screen in WoW Forever](assets/hordeclicker-cover.jpg)
+
 A free, portable Windows x64 autoclicker for Horde character creation in WoW Forever (World of Warcraft).
 
 [Releases](https://github.com/Lxgivvyl/Hordeclicker/releases) · [Video demo](https://youtu.be/86Qr7rZCTDw) · [Report a bug](https://github.com/Lxgivvyl/Hordeclicker/issues/new?template=bug-report.md) · [Українською](docs/uk.md)
