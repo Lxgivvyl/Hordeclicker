@@ -2,7 +2,7 @@
 
 Безкоштовний портативний автоклікер для Windows x64, який автоматизує спроби створити персонажа за Орду у WoW Forever (World of Warcraft).
 
-[Релізи](https://github.com/Lxgivvyl/Hordeclicker/releases) · [Відеодемонстрація](https://youtu.be/86Qr7rZCTDw) · [Повідомити про помилку](https://github.com/Lxgivvyl/Hordeclicker/issues/new) · [English](../README.md)
+[Релізи](https://github.com/Lxgivvyl/Hordeclicker/releases) · [Відеодемонстрація](https://youtu.be/86Qr7rZCTDw) · [Повідомити про помилку](https://github.com/Lxgivvyl/Hordeclicker/issues/new?template=bug-report.md) · [English](../README.md)
 
 Hordeclicker надсилає Enter у вибране вікно WoW і розпізнає стан екрана, щоб визначити, коли зупинитися. Програма не розблоковує Орду, не прогнозує відкриття й не гарантує створення персонажа.
 
@@ -33,7 +33,7 @@ Hordeclicker надсилає Enter у вибране вікно WoW і розп
 
 Розпізнавання екрана виконується локально. Додаткова діагностика може зберігати знімки екрана на диск. Перед тим як додавати знімки чи журнали, видали дані акаунта та іншу особисту інформацію.
 
-Якщо щось не працює, [створи GitHub Issue](https://github.com/Lxgivvyl/Hordeclicker/issues/new) і вкажи версії програми та Windows, мову клієнта й кроки для відтворення проблеми.
+Якщо щось не працює, [створи GitHub Issue](https://github.com/Lxgivvyl/Hordeclicker/issues/new?template=bug-report.md) і вкажи версії програми та Windows, мову клієнта й кроки для відтворення проблеми.
 
 ## Добровільні пожертви
 

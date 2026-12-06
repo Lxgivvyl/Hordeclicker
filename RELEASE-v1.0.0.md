@@ -22,4 +22,4 @@ Get-FileHash -Algorithm SHA256 -LiteralPath '.\Hordeclicker-v1.0.0-win-x64.zip'
 
 Compare the entire result with the digest above. A matching hash verifies file integrity, not safety.
 
-[English guide](https://github.com/Lxgivvyl/Hordeclicker/blob/main/README.md) · [Українська інструкція](https://github.com/Lxgivvyl/Hordeclicker/blob/main/docs/uk.md) · [Report an issue](https://github.com/Lxgivvyl/Hordeclicker/issues/new)
+[English guide](https://github.com/Lxgivvyl/Hordeclicker/blob/main/README.md) · [Українська інструкція](https://github.com/Lxgivvyl/Hordeclicker/blob/main/docs/uk.md) · [Report an issue](https://github.com/Lxgivvyl/Hordeclicker/issues/new?template=bug-report.md)
