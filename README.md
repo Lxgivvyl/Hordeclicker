@@ -4,15 +4,23 @@
 
 A free, portable Windows x64 autoclicker for Horde character creation in WoW Forever (World of Warcraft).
 
-[Releases](https://github.com/Lxgivvyl/Hordeclicker/releases) · [Video demo](https://youtu.be/86Qr7rZCTDw) · [Report a bug](https://github.com/Lxgivvyl/Hordeclicker/issues/new?template=bug-report.md) · [Українською](docs/uk.md)
+[![Download free: Windows x64](https://img.shields.io/badge/Download%20FREE%20%7C%20Windows%20x64-237447?style=for-the-badge)](https://github.com/Lxgivvyl/Hordeclicker/releases/download/v1.0.0/Hordeclicker-v1.0.0-win-x64.zip) [![Video tutorial on YouTube](https://img.shields.io/badge/Video%20tutorial-A92B2B?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/86Qr7rZCTDw)
 
-Hordeclicker sends Enter to the selected WoW window and uses screen recognition to decide when to stop. It does not unlock the Horde, predict when character creation will reopen, or guarantee that a character will be created.
+[![Latest release](https://img.shields.io/github/v/release/Lxgivvyl/Hordeclicker?label=release&color=356baf)](https://github.com/Lxgivvyl/Hordeclicker/releases/latest) [![GitHub release downloads](https://img.shields.io/github/downloads/Lxgivvyl/Hordeclicker/total?label=downloads&color=526075)](https://github.com/Lxgivvyl/Hordeclicker/releases) [![GitHub stars](https://img.shields.io/github/stars/Lxgivvyl/Hordeclicker?label=stars&color=975b17)](https://github.com/Lxgivvyl/Hordeclicker/stargazers)
+
+[Download ZIP](https://github.com/Lxgivvyl/Hordeclicker/releases/download/v1.0.0/Hordeclicker-v1.0.0-win-x64.zip) · [Latest release](https://github.com/Lxgivvyl/Hordeclicker/releases/latest) · [Video tutorial](https://youtu.be/86Qr7rZCTDw) · [Report a bug](https://github.com/Lxgivvyl/Hordeclicker/issues/new?template=bug-report.md)
+
+**Languages:** [Українська](docs/uk.md) · [Deutsch](docs/de.md) · [Français](docs/fr.md) · [Español](docs/es.md) · [Polski](docs/pl.md) · [Русский](docs/ru.md) · [Português (Brasil)](docs/pt-BR.md) · [Italiano](docs/it.md)
+
+## Can't create a Horde character in WoW Forever?
+
+A Horde faction lock is set by the game. Hordeclicker sends Enter to the selected WoW window and uses screen recognition to decide when to stop. It does not unlock the Horde, predict when character creation will reopen, or guarantee that a character will be created.
 
 > Hordeclicker is an independent third-party tool, not approved by Blizzard. Automated input may violate the [Blizzard End User License Agreement](https://www.blizzard.com/en-gb/legal/08b946df-660a-40e4-a072-1fbde65173b1/blizzard-end-user-license-agreement) and can result in account sanctions.
 
 ## Download and run
 
-1. Open [Releases](https://github.com/Lxgivvyl/Hordeclicker/releases), select **v1.0.0**, and expand **Assets**.
+1. Open the [latest release](https://github.com/Lxgivvyl/Hordeclicker/releases/latest) and expand **Assets**.
 2. Download `Hordeclicker-v1.0.0-win-x64.zip`. Do not download GitHub’s **Source code** ZIP or TAR.GZ: those do not contain the Windows app.
 3. Verify the ZIP against the [SHA-256 checksum](SHA256SUMS.txt). In PowerShell, run this from the folder containing the ZIP:
 

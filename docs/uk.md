@@ -4,15 +4,23 @@
 
 Безкоштовний портативний автоклікер для Windows x64, який автоматизує спроби створити персонажа за Орду у WoW Forever (World of Warcraft).
 
-[Релізи](https://github.com/Lxgivvyl/Hordeclicker/releases) · [Відеодемонстрація](https://youtu.be/86Qr7rZCTDw) · [Повідомити про помилку](https://github.com/Lxgivvyl/Hordeclicker/issues/new?template=bug-report.md) · [English](../README.md)
+[![Завантажити безкоштовно: Windows x64](https://img.shields.io/badge/Download%20FREE%20%7C%20Windows%20x64-237447?style=for-the-badge)](https://github.com/Lxgivvyl/Hordeclicker/releases/download/v1.0.0/Hordeclicker-v1.0.0-win-x64.zip) [![Відеоінструкція на YouTube](https://img.shields.io/badge/Video%20tutorial-A92B2B?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/86Qr7rZCTDw)
 
-Hordeclicker надсилає Enter у вибране вікно WoW і розпізнає стан екрана, щоб визначити, коли зупинитися. Програма не розблоковує Орду, не прогнозує відкриття й не гарантує створення персонажа.
+[![Latest release](https://img.shields.io/github/v/release/Lxgivvyl/Hordeclicker?label=release&color=356baf)](https://github.com/Lxgivvyl/Hordeclicker/releases/latest) [![GitHub release downloads](https://img.shields.io/github/downloads/Lxgivvyl/Hordeclicker/total?label=downloads&color=526075)](https://github.com/Lxgivvyl/Hordeclicker/releases) [![GitHub stars](https://img.shields.io/github/stars/Lxgivvyl/Hordeclicker?label=stars&color=975b17)](https://github.com/Lxgivvyl/Hordeclicker/stargazers)
+
+[Завантажити ZIP](https://github.com/Lxgivvyl/Hordeclicker/releases/download/v1.0.0/Hordeclicker-v1.0.0-win-x64.zip) · [Останній реліз](https://github.com/Lxgivvyl/Hordeclicker/releases/latest) · [Відеоінструкція](https://youtu.be/86Qr7rZCTDw) · [Повідомити про помилку](https://github.com/Lxgivvyl/Hordeclicker/issues/new?template=bug-report.md)
+
+**Мови:** [English](../README.md) · [Deutsch](de.md) · [Français](fr.md) · [Español](es.md) · [Polski](pl.md) · [Русский](ru.md) · [Português (Brasil)](pt-BR.md) · [Italiano](it.md)
+
+## Не можеш створити персонажа за Орду у WoW Forever?
+
+Обмеження фракції встановлює гра. Hordeclicker надсилає Enter у вибране вікно WoW і розпізнає стан екрана, щоб визначити, коли зупинитися. Програма не розблоковує Орду, не прогнозує відкриття й не гарантує створення персонажа.
 
 > Hordeclicker є незалежною сторонньою програмою, не схваленою Blizzard. Автоматичне введення може порушувати [ліцензійну угоду Blizzard](https://www.blizzard.com/en-gb/legal/08b946df-660a-40e4-a072-1fbde65173b1/blizzard-end-user-license-agreement) і призвести до санкцій щодо акаунта.
 
 ## Завантаження та запуск
 
-1. Відкрий [Releases](https://github.com/Lxgivvyl/Hordeclicker/releases), вибери **v1.0.0** і розгорни **Assets**.
+1. Відкрий [останній реліз](https://github.com/Lxgivvyl/Hordeclicker/releases/latest) і розгорни **Assets**.
 2. Завантаж `Hordeclicker-v1.0.0-win-x64.zip`. Архіви GitHub **Source code** (ZIP або TAR.GZ) не містять готової програми для Windows.
 3. Звір SHA-256 архіву з [контрольною сумою](../SHA256SUMS.txt). У PowerShell із папки, де лежить ZIP, виконай:
 
