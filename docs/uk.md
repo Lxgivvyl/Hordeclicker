@@ -40,3 +40,11 @@ Hordeclicker надсилає Enter у вибране вікно WoW і розп
 ## Добровільні пожертви
 
 Hordeclicker можна безкоштовно завантажити й використовувати. Пожертви добровільні та не відкривають додаткових функцій, доступу до завантажень чи підтримки.
+
+| Актив і мережа | Адреса |
+| --- | --- |
+| USDT — TRC20 (TRON) | `TLHBHGq5KdrL9quzyJ9BeiVK5mS4sVfk7t` |
+| USDT — BEP20 (BNB Smart Chain) | `0xdbb8d08526a7926ffebc3a99348c79c8a90b1080` |
+| SOL — Solana | `CdTupSYt234Nooo2apTjgvRMgqX6gUVzH6GwypGUG8sB` |
+
+Для кожної адреси використовуй лише вказані актив і мережу.

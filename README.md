@@ -40,3 +40,11 @@ If something fails, [open a GitHub issue](https://github.com/Lxgivvyl/Hordeclick
 ## Voluntary donations
 
 Hordeclicker is free to download and use. Donations are optional and do not unlock downloads, features, or support.
+
+| Asset and network | Address |
+| --- | --- |
+| USDT — TRC20 (TRON) | `TLHBHGq5KdrL9quzyJ9BeiVK5mS4sVfk7t` |
+| USDT — BEP20 (BNB Smart Chain) | `0xdbb8d08526a7926ffebc3a99348c79c8a90b1080` |
+| SOL — Solana | `CdTupSYt234Nooo2apTjgvRMgqX6gUVzH6GwypGUG8sB` |
+
+Use only the asset and network shown for each address.
