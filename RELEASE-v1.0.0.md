@@ -1,12 +1,14 @@
-# Hordeclicker v1.0.0 · Windows x64 portable
+## Hordeclicker v1.0.0 for Windows x64
 
-Download **Hordeclicker-v1.0.0-win-x64.zip** from **Assets** below. The automatically generated “Source code” archives are not the Windows app.
+First portable release of Hordeclicker, an independent autoclicker for the Horde character creation screen in WoW Forever. Tested on Windows 11 x64; Windows 10 compatibility has not been verified.
 
-1. Extract the entire ZIP.
-2. Keep the `_internal` folder next to `Hordeclicker.exe`.
-3. Review the account risk before using this third-party automation tool. It is not endorsed by Blizzard and automated input may lead to sanctions.
+### Download and run
 
-The ZIP includes the multilingual interface, local screen recognition, and the [video demo](https://youtu.be/86Qr7rZCTDw) link in the welcome and About screens and in README.txt.
+1. In **Assets**, download **Hordeclicker-v1.0.0-win-x64.zip**. GitHub's **Source code** archives do not contain the Windows app.
+2. Verify the ZIP with **SHA-256** below.
+3. Extract the entire archive, keep `_internal` next to `Hordeclicker.exe`, and run the EXE from the extracted folder. No installation is required.
+
+Hordeclicker does not unlock the faction or guarantee character creation. It is not affiliated with or endorsed by Blizzard. Automated input may violate the [Blizzard End User License Agreement](https://www.blizzard.com/en-gb/legal/08b946df-660a-40e4-a072-1fbde65173b1/blizzard-end-user-license-agreement) and could result in account sanctions.
 
 ### Verify the download
 
@@ -18,4 +20,6 @@ In PowerShell, from the folder containing the ZIP:
 Get-FileHash -Algorithm SHA256 -LiteralPath '.\Hordeclicker-v1.0.0-win-x64.zip'
 ```
 
-Compare the entire result with the digest above. GitHub’s digest for the uploaded ZIP matches this value.
+Compare the entire result with the digest above. A matching hash verifies file integrity, not safety.
+
+[English guide](https://github.com/Lxgivvyl/Hordeclicker/blob/main/README.md) · [Українська інструкція](https://github.com/Lxgivvyl/Hordeclicker/blob/main/docs/uk.md) · [Report an issue](https://github.com/Lxgivvyl/Hordeclicker/issues/new?template=bug-report.md)

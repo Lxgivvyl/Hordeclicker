@@ -4,7 +4,7 @@
 
 A free, portable Windows x64 autoclicker for Horde character creation in WoW Forever (World of Warcraft).
 
-[Releases](https://github.com/Lxgivvyl/Hordeclicker/releases) · [Video demo](https://youtu.be/86Qr7rZCTDw) · [Report a bug](https://github.com/Lxgivvyl/Hordeclicker/issues/new) · [Українською](docs/uk.md)
+[Releases](https://github.com/Lxgivvyl/Hordeclicker/releases) · [Video demo](https://youtu.be/86Qr7rZCTDw) · [Report a bug](https://github.com/Lxgivvyl/Hordeclicker/issues/new?template=bug-report.md) · [Українською](docs/uk.md)
 
 Hordeclicker sends Enter to the selected WoW window and uses screen recognition to decide when to stop. It does not unlock the Horde, predict when character creation will reopen, or guarantee that a character will be created.
 
@@ -35,7 +35,7 @@ A matching hash verifies file integrity, not safety. This release was tested on 
 
 Screen recognition runs locally. Optional diagnostics can save screenshots to disk. Before attaching screenshots or logs, remove account details and other personal information.
 
-If something fails, [open a GitHub issue](https://github.com/Lxgivvyl/Hordeclicker/issues/new) with your app version, Windows version, game-client language, and the steps to reproduce it.
+If something fails, [open a GitHub issue](https://github.com/Lxgivvyl/Hordeclicker/issues/new?template=bug-report.md) with your app version, Windows version, game-client language, and the steps to reproduce it.
 
 ## Voluntary donations
 
