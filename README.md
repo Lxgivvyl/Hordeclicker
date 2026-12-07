@@ -4,11 +4,11 @@
 
 A free, portable Windows x64 autoclicker for Horde character creation in WoW Forever (World of Warcraft).
 
-[![Download free: Windows x64](https://img.shields.io/badge/Download%20FREE%20%7C%20Windows%20x64-237447?style=for-the-badge)](https://github.com/Lxgivvyl/Hordeclicker/releases/download/v1.0.0/Hordeclicker-v1.0.0-win-x64.zip) [![Video tutorial on YouTube](https://img.shields.io/badge/Video%20tutorial-A92B2B?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/86Qr7rZCTDw)
+[![Download free: Windows x64](https://img.shields.io/badge/Download%20FREE%20%7C%20Windows%20x64-237447?style=for-the-badge)](https://github.com/Lxgivvyl/Hordeclicker/releases/download/v1.0.0/Hordeclicker-v1.0.win-x64.zip) [![Video tutorial on YouTube](https://img.shields.io/badge/Video%20tutorial-A92B2B?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/86Qr7rZCTDw)
 
 [![Latest release](https://img.shields.io/github/v/release/Lxgivvyl/Hordeclicker?label=release&color=356baf)](https://github.com/Lxgivvyl/Hordeclicker/releases/latest) [![GitHub release downloads](https://img.shields.io/github/downloads/Lxgivvyl/Hordeclicker/total?label=downloads&color=526075)](https://github.com/Lxgivvyl/Hordeclicker/releases) [![GitHub stars](https://img.shields.io/github/stars/Lxgivvyl/Hordeclicker?label=stars&color=975b17)](https://github.com/Lxgivvyl/Hordeclicker/stargazers)
 
-[Download ZIP](https://github.com/Lxgivvyl/Hordeclicker/releases/download/v1.0.0/Hordeclicker-v1.0.0-win-x64.zip) · [Latest release](https://github.com/Lxgivvyl/Hordeclicker/releases/latest) · [Video tutorial](https://youtu.be/86Qr7rZCTDw) · [Report a bug](https://github.com/Lxgivvyl/Hordeclicker/issues/new?template=bug-report.md)
+[Download ZIP](https://github.com/Lxgivvyl/Hordeclicker/releases/download/v1.0.0/Hordeclicker-v1.0.win-x64.zip) · [Latest release](https://github.com/Lxgivvyl/Hordeclicker/releases/latest) · [Video tutorial](https://youtu.be/86Qr7rZCTDw) · [Report a bug](https://github.com/Lxgivvyl/Hordeclicker/issues/new?template=bug-report.md)
 
 **Languages:** [Українська](docs/uk.md) · [Deutsch](docs/de.md) · [Français](docs/fr.md) · [Español](docs/es.md) · [Polski](docs/pl.md) · [Русский](docs/ru.md) · [Português (Brasil)](docs/pt-BR.md) · [Italiano](docs/it.md)
 
@@ -21,17 +21,24 @@ A Horde faction lock is set by the game. Hordeclicker sends Enter to the selecte
 ## Download and run
 
 1. Open the [latest release](https://github.com/Lxgivvyl/Hordeclicker/releases/latest) and expand **Assets**.
-2. Download `Hordeclicker-v1.0.0-win-x64.zip`. Do not download GitHub’s **Source code** ZIP or TAR.GZ: those do not contain the Windows app.
+2. Download `Hordeclicker-v1.0.win-x64.zip`. Do not download GitHub's **Source code** ZIP or TAR.GZ: those do not contain the Windows app.
 3. Verify the ZIP against the [SHA-256 checksum](SHA256SUMS.txt). In PowerShell, run this from the folder containing the ZIP:
 
    ```powershell
-   Get-FileHash -Algorithm SHA256 -LiteralPath '.\Hordeclicker-v1.0.0-win-x64.zip'
+   Get-FileHash -Algorithm SHA256 -LiteralPath '.\Hordeclicker-v1.0.win-x64.zip'
    ```
 
 4. Extract the **entire** ZIP. Keep `_internal` next to `Hordeclicker.exe` and launch the EXE from the extracted folder. No installation is required.
 5. Choose your app and WoW client languages and follow the on-screen instructions.
 
-A matching hash verifies file integrity, not safety. This release was tested on Windows 11 x64; Windows 10 has not been verified.
+A matching hash verifies file integrity, not safety.
+
+## Windows compatibility
+
+- **Windows 11 x64:** tested successfully on the developer's PC.
+- **Windows 10 22H2 x64:** compatibility improvements implemented; practical testing is pending.
+- Automatic selection of the appropriate Windows Graphics Capture mode.
+- No separate installation of Python or Tesseract is required.
 
 ## Features
 
@@ -56,3 +63,8 @@ Hordeclicker is free to download and use. Donations are optional and do not unlo
 | SOL — Solana | `CdTupSYt234Nooo2apTjgvRMgqX6gUVzH6GwypGUG8sB` |
 
 Use only the asset and network shown for each address.
+
+**Developed by @Lxgivvyl**
+
+**FOR THE HORDE!**
+
