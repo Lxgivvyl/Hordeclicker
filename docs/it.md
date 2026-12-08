@@ -4,14 +4,16 @@
 
 Autoclicker gratuito e portatile per Windows x64 per tentare di creare personaggi dell’Orda in WoW Forever. Invia Invio alla finestra scelta, anche in background. Si ferma quando riconosce la schermata di selezione. Non sblocca l’Orda, non prevede la riapertura e non garantisce la creazione.
 
+**Aggiornamento v1.0.2 (FIX-01):** Se l’acquisizione o il riconoscimento dello schermo non funziona, le pressioni di Invio possono continuare anche dopo la creazione del personaggio. L’arresto automatico avviene solo quando la schermata di selezione viene riconosciuta in modo affidabile. Per fermare manualmente il programma, premi STOP o Ctrl+Shift+F8.
+
 > Hordeclicker è uno strumento indipendente, non approvato da Blizzard. Automatizzare i comandi può violare il [Contratto di licenza con l’utente finale di Blizzard](https://www.blizzard.com/en-gb/legal/08b946df-660a-40e4-a072-1fbde65173b1/blizzard-end-user-license-agreement) e comportare sanzioni per l’account.
 
 ## Download e avvio
 
-1. Apri [l’ultima versione su GitHub](https://github.com/Lxgivvyl/Hordeclicker/releases/latest). Da **Assets**, scarica `Hordeclicker-v1.0.0-win-x64.zip`. Gli archivi **Source code** non contengono l’app per Windows.
+1. Apri [l’ultima versione su GitHub](https://github.com/Lxgivvyl/Hordeclicker/releases/latest). Da **Assets**, scarica `Hordeclicker-v1.0.win-x64.zip`. Gli archivi **Source code** non contengono l’app per Windows.
 2. Confronta il [checksum SHA-256](../SHA256SUMS.txt). La corrispondenza conferma l’integrità del file, non la sicurezza del programma.
 3. Estrai **tutto** lo ZIP. Lascia la cartella `_internal` accanto a `Hordeclicker.exe` e avvia l’EXE dalla cartella estratta. Non serve installarlo.
-4. Seleziona la lingua dell’app e quella del client WoW, poi segui le istruzioni. Versione testata su Windows 11 x64; Windows 10 non è stato verificato.
+4. Seleziona la lingua dell’app e quella del client WoW, poi segui le istruzioni. La versione 1.0.2 è stata verificata su un banco di prova locale con Windows 11 x64. Include miglioramenti di compatibilità con Windows 10 22H2 x64; restano da completare i test pratici su Windows 10 e la verifica completa di questa versione nel gioco.
 
 ## Privacy e assistenza
 

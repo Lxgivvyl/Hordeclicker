@@ -4,15 +4,17 @@
 
 Hordeclicker to darmowy, przenośny autokliker dla Windows x64, który pomaga tworzyć postacie Hordy w WoW Forever (World of Warcraft). Naciska Enter w wybranym oknie gry, także w tle. Analizuje obraz lokalnie i zatrzymuje się po wykryciu powrotu do ekranu wyboru postaci. Nie zdejmuje blokady Hordy, nie przewiduje terminu jej zdjęcia i nie gwarantuje utworzenia postaci.
 
+**Aktualizacja v1.0.2 (FIX-01):** Jeśli przechwytywanie lub rozpoznawanie ekranu nie działa, naciskanie Enter może trwać również po utworzeniu postaci. Automatyczne zatrzymanie następuje tylko po wiarygodnym rozpoznaniu ekranu wyboru postaci. Aby zatrzymać program ręcznie, naciśnij STOP lub Ctrl+Shift+F8.
+
 > Hordeclicker to niezależne narzędzie, którego Blizzard nie zatwierdził. Automatyczne naciskanie klawiszy może naruszać [umowę licencyjną Blizzard](https://www.blizzard.com/en-gb/legal/08b946df-660a-40e4-a072-1fbde65173b1/blizzard-end-user-license-agreement) i skutkować sankcjami na koncie.
 
 ## Pobieranie i uruchamianie
 
-1. Otwórz [najnowsze wydanie](https://github.com/Lxgivvyl/Hordeclicker/releases/latest) i pobierz `Hordeclicker-v1.0.0-win-x64.zip` z sekcji **Assets**. Automatycznie tworzone archiwa **Source code** nie zawierają aplikacji dla Windows.
+1. Otwórz [najnowsze wydanie](https://github.com/Lxgivvyl/Hordeclicker/releases/latest) i pobierz `Hordeclicker-v1.0.win-x64.zip` z sekcji **Assets**. Automatycznie tworzone archiwa **Source code** nie zawierają aplikacji dla Windows.
 2. Porównaj plik ZIP z [sumą kontrolną SHA-256](../SHA256SUMS.txt). Zgodność potwierdza integralność pliku, a nie jego bezpieczeństwo.
 3. Rozpakuj całe archiwum. Folder `_internal` musi znajdować się obok `Hordeclicker.exe`. Uruchom plik EXE z rozpakowanego folderu, wybierz języki aplikacji i klienta gry, a następnie postępuj zgodnie z instrukcjami na ekranie. Instalacja nie jest potrzebna.
 
-Program przetestowano w Windows 11 x64. Zgodności z Windows 10 nie sprawdzono.
+Wersję 1.0.2 sprawdzono na lokalnym stanowisku testowym z Windows 11 x64. Zawiera poprawki zgodności z Windows 10 22H2 x64; praktyczne testy w Windows 10 oraz pełna weryfikacja tej wersji w grze nadal są przed nami.
 
 ## Zgłaszanie błędów
 
