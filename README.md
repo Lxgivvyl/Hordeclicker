@@ -18,6 +18,31 @@ A Horde faction lock is set by the game. Hordeclicker sends Enter to the selecte
 
 > Hordeclicker is an independent third-party tool, not approved by Blizzard. Automated input may violate the [Blizzard End User License Agreement](https://www.blizzard.com/en-gb/legal/08b946df-660a-40e4-a072-1fbde65173b1/blizzard-end-user-license-agreement) and can result in account sanctions.
 
+> **IMPORTANT — Recommended UI Scale (interface scale): 77%**
+>
+> If Hordeclicker stops after the first Enter or reports a transition timeout, try setting **UI Scale to 77%** in the WoW graphics settings (not Windows display scaling). This is a temporary workaround; an update to improve compatibility with different UI scales is in development. It may not resolve every case.
+
+<details>
+<summary>UI Scale 77% — instructions in other languages</summary>
+
+**Українська:** Якщо Hordeclicker зупиняється після першого Enter або видає помилку переходу, спробуйте встановити **UI Scale (масштаб інтерфейсу) — 77%** у графічних налаштуваннях WoW, а не в налаштуваннях масштабування Windows. Це тимчасове рішення; оновлення для підтримки різних масштабів інтерфейсу розробляється. Ця рекомендація може допомогти не в усіх випадках.
+
+**Deutsch:** Wenn Hordeclicker nach dem ersten Drücken der Eingabetaste stoppt oder einen Zeitüberschreitungsfehler beim Zustandswechsel meldet, versuche, **UI Scale (Benutzeroberflächenskalierung) auf 77 %** in den WoW-Grafikeinstellungen einzustellen, nicht in den Windows-Anzeigeeinstellungen. Dies ist eine vorläufige Lösung; ein Update zur besseren Unterstützung verschiedener UI-Skalierungen ist in Arbeit. Die Lösung hilft möglicherweise nicht in jedem Fall.
+
+**Français :** Si Hordeclicker s’arrête après le premier appui sur Entrée ou signale un dépassement du délai de transition, essayez de régler **UI Scale (échelle de l’interface) sur 77 %** dans les paramètres graphiques de WoW, et non dans les paramètres de mise à l’échelle de Windows. Il s’agit d’une solution temporaire ; une mise à jour visant à améliorer la compatibilité avec différentes échelles d’interface est en cours de développement. Cette solution peut ne pas fonctionner dans tous les cas.
+
+**Español:** Si Hordeclicker se detiene después de pulsar Enter por primera vez o indica que se ha agotado el tiempo de espera de la transición, prueba a configurar **UI Scale (escala de la interfaz) al 77 %** en los ajustes gráficos de WoW, no en los ajustes de escala de Windows. Es una solución temporal; se está desarrollando una actualización para mejorar la compatibilidad con distintas escalas de interfaz. Puede que no funcione en todos los casos.
+
+**Polski:** Jeśli Hordeclicker zatrzymuje się po pierwszym naciśnięciu Enter lub zgłasza przekroczenie czasu oczekiwania na zmianę stanu, spróbuj ustawić **UI Scale (skalę interfejsu) na 77%** w ustawieniach grafiki WoW, a nie w ustawieniach skalowania systemu Windows. To tymczasowe rozwiązanie; trwają prace nad aktualizacją poprawiającą zgodność z różnymi skalami interfejsu. Rozwiązanie może nie pomóc w każdym przypadku.
+
+**Русский:** Если Hordeclicker останавливается после первого Enter или выдаёт ошибку перехода, попробуйте установить **UI Scale (масштаб интерфейса) — 77%** в графических настройках WoW, а не в настройках масштабирования Windows. Это временное решение; разрабатывается обновление для улучшения совместимости с разными масштабами интерфейса. Эта рекомендация может помочь не во всех случаях.
+
+**Português (Brasil):** Se o Hordeclicker parar após o primeiro Enter ou apresentar um erro de tempo limite na transição, tente ajustar **UI Scale (escala da interface) para 77%** nas configurações gráficas do WoW, não nas configurações de escala do Windows. Esta é uma solução temporária; uma atualização para melhorar a compatibilidade com diferentes escalas da interface está em desenvolvimento. A solução pode não funcionar em todos os casos.
+
+**Italiano:** Se Hordeclicker si arresta dopo il primo Invio o segnala il superamento del tempo di attesa della transizione, prova a impostare **UI Scale (scala dell’interfaccia) al 77%** nelle impostazioni grafiche di WoW, non nelle impostazioni di ridimensionamento di Windows. È una soluzione temporanea; è in fase di sviluppo un aggiornamento per migliorare la compatibilità con diverse scale dell’interfaccia. Potrebbe non funzionare in tutti i casi.
+
+</details>
+
 ## Download and run
 
 1. Open the [latest release](https://github.com/Lxgivvyl/Hordeclicker/releases/latest) and expand **Assets**.
